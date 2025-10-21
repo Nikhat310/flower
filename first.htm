@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    html,body {
+      height: 100vh;
+      background-color: rgb(220, 228, 229);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .navbar {
+      background-color: darkgreen;
+      display: flex;
+      justify-content:space-between;
+      padding: 20px;
+      margin:0;
+    }
+    ul {
+      overflow: hidden;
+      padding: 0;
+      margin: 0;
+    }
+    ul li{
+      list-style-type: none;
+      display: inline;
+      padding: 0;
+      margin: 0;
+    }
+    a {
+      text-align: center;
+      text-decoration: underline;
+      padding: 5px;
+      font-size: 20px;
+      color: antiquewhite;
+    }
+    a:hover{
+      background-color: rgb(92, 188, 95);
+      color: black;
+    }
+    button{
+      padding: 5px;
+      font-size: 15px;
+
+    }
+    .container {
+      background-color: rgb(143, 158, 153);
+      display: grid;
+      grid-template-columns: 25% 25% 25% 25%;
+      padding: 20px;
+    }
+
+    .container div {
+      background-color: black;
+      border: 2px solid wheat;
+      padding: 10px;
+      font-size: 30px;
+      text-align: center;
+    }
+    .img {
+      width: 100px;
+     height: 100px;
+     padding: 20px;
+    }
+  </style>
+
+</head>
+
+<body>
+  <div>
+  <div class="navbar">
+    <div>
+    <button>click here</button>
+    <button>log in</button>
+    </div>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">contact</a></li>
+      <li><a href="#">about us</a></li>
+      <li><a href="#">service</a></li>
+    </ul>
+  </div>
+  <div class="container">
+  <div><img src=".vscode/bougainvillea.jpeg"></div>
+  <div><img src=".vscode/rose.jpeg" width="200px"></div>
+  <div><img src=".vscode/hibiscus.jpeg"></div>
+  <div><img src=".vscode/lotus.jpeg"></div>
+  <div><img src=".vscode/marigold.jpeg"></div>
+  <div><img src=".vscode/sunflower.jpeg"></div>
+  <div><img src=".vscode/tulip.jpeg"></div>
+  <div><img src=".vscode/download.jpeg"></div>
+  </div>
+  </div>
+
+</body>
+
+</html>
